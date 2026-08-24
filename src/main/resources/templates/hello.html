@@ -1,0 +1,14 @@
+<!doctype html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <title>Tehtava2: Hello</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  </head>
+  <body>
+    <h1 th:text="'Hello ' + ${nimi} + ' ikäsi on '+ ${ika}">Hello</h1>
+    <div th:if="${ika} > 17">
+      <span th:text="'Hello ' + ${nimi}"></span>
+    </div>
+    <div th:if="${ika} &lt; 18">Olet liian nuori</div>
+  </body>
+</html>
