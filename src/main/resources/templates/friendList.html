@@ -1,0 +1,20 @@
+<!doctype html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <title>Ystävät</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  </head>
+  <body>
+    <table>
+      <tr>
+        <th>Etunimi</th>
+        <th>Sukunimi</th>
+      </tr>
+      <tr th:each="ystis : ${friends}">
+        <td th:text="${ystis.firstName}">1</td>
+        <td th:text="${ystis.lastName}">Text ...</td>
+      </tr>
+    </table>
+    <a th:href="@{/add}">Add friend</a>
+  </body>
+</html>
